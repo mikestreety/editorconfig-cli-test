@@ -1,0 +1,14 @@
+{
+    "name": "mike/editorconfig-test",
+    "type": "project",
+    "require-dev": {
+        "armin/editorconfig-cli": "^2.1"
+    },
+    "authors": [
+        {
+            "name": "Mike Street",
+            "email": "mike@liquidlight.co.uk"
+        }
+    ],
+    "require": {}
+}
